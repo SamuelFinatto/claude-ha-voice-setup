@@ -9,6 +9,8 @@ Raspberry Pi + USB mic/speaker ──▶ Home Assistant Assist
                                     └─ Text-to-speech  : OpenRouter (Gemini TTS, …) via the OpenRouter Voice add-on
 ```
 
+Speech-to-text and text-to-speech run through the **[OpenRouter Voice add-on](https://github.com/SamuelFinatto/ha-addon-openrouter-voice)**, a Home Assistant add-on that connects Assist to OpenRouter's audio APIs through the Wyoming protocol. Claude installs and configures it for you; you don't need to add it by hand.
+
 > 🇧🇷 **Português:** veja [abaixo](#português).
 
 ## What Claude does for you
@@ -18,7 +20,7 @@ Raspberry Pi + USB mic/speaker ──▶ Home Assistant Assist
 | Raspberry Pi | Prints your SSH key, finds the Pi on the LAN, checks SSH and sudo | Flash Raspberry Pi OS Lite with Raspberry Pi Imager (paste the key) |
 | Mic & speaker | Detects USB audio, sets levels, plays a test beep, records and measures your voice | Say whether you heard the beep, speak for 4 s |
 | OpenRouter | Validates the key, picks STT/TTS/LLM models from the live catalog | Create the account, add credits, create a key, save it to a file |
-| Home Assistant | Installs and configures the OpenRouter Voice add-on, the Wyoming and OpenRouter integrations, the LLM agent and its prompt, and the Assist pipeline, all through the HA API | Create a long-lived access token and save it to a file |
+| Home Assistant | Installs and configures the [OpenRouter Voice add-on](https://github.com/SamuelFinatto/ha-addon-openrouter-voice), the Wyoming and OpenRouter integrations, the LLM agent and its prompt, and the Assist pipeline, all through the HA API | Create a long-lived access token and save it to a file |
 | Satellite | Installs **Linux Voice Assistant** (recommended) or **Wyoming Satellite**, connects it to HA, assigns the pipeline and wake word | Type your sudo password if the Pi asks for it |
 | Test | Watches the logs while you talk and explains each stage | Say the wake word and a question |
 
@@ -77,7 +79,7 @@ Community project, not affiliated with Anthropic, Home Assistant / Open Home Fou
 
 ## Português
 
-Plugin do [Claude Code](https://code.claude.com) com a skill `/ha-voice:setup`. Com ela, o Claude monta do zero um **assistente de voz do Home Assistant num Raspberry Pi**: STT, TTS e LLM pelo **OpenRouter**, e o satélite **Linux Voice Assistant** (recomendado) ou **Wyoming Satellite**. Ele mesmo roda quase todos os comandos: acha o Pi na rede, testa microfone e alto-falante, instala e configura o add-on, as integrações, o agente de conversa e o pipeline pela API do HA, instala o satélite e acompanha os logs no teste final.
+Plugin do [Claude Code](https://code.claude.com) com a skill `/ha-voice:setup`. Com ela, o Claude monta do zero um **assistente de voz do Home Assistant num Raspberry Pi**: STT, TTS e LLM pelo **OpenRouter** (STT e TTS pelo add-on [OpenRouter Voice](https://github.com/SamuelFinatto/ha-addon-openrouter-voice), que o Claude instala sozinho), e o satélite **Linux Voice Assistant** (recomendado) ou **Wyoming Satellite**. Ele mesmo roda quase todos os comandos: acha o Pi na rede, testa microfone e alto-falante, instala e configura o add-on, as integrações, o agente de conversa e o pipeline pela API do HA, instala o satélite e acompanha os logs no teste final.
 
 Você só precisa:
 - gravar o Raspberry Pi OS com o Raspberry Pi Imager;
