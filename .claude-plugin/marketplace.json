@@ -1,0 +1,14 @@
+{
+  "name": "ha-voice-setup",
+  "owner": { "name": "Samuel Finatto" },
+  "metadata": {
+    "description": "Claude Code skills to build a Home Assistant voice assistant on a Raspberry Pi with OpenRouter STT/TTS/LLM."
+  },
+  "plugins": [
+    {
+      "name": "ha-voice",
+      "source": "./plugins/ha-voice",
+      "description": "Guided, mostly hands-off setup of a Raspberry Pi voice satellite (Linux Voice Assistant or Wyoming) for Home Assistant Assist, with OpenRouter for speech-to-text, text-to-speech and the LLM agent."
+    }
+  ]
+}

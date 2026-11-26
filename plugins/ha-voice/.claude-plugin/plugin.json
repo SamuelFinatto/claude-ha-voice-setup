@@ -1,0 +1,10 @@
+{
+  "name": "ha-voice",
+  "version": "0.1.0",
+  "description": "Set up a Raspberry Pi voice satellite for Home Assistant Assist with OpenRouter STT/TTS/LLM: Pi + SSH, USB mic/speaker, OpenRouter key, HA token, add-on, integrations, pipeline and Linux Voice Assistant or Wyoming Satellite.",
+  "author": { "name": "Samuel Finatto" },
+  "homepage": "https://github.com/SamuelFinatto/claude-ha-voice-setup",
+  "repository": "https://github.com/SamuelFinatto/claude-ha-voice-setup",
+  "license": "MIT",
+  "keywords": ["home-assistant", "voice", "assist", "raspberry-pi", "openrouter", "wyoming", "linux-voice-assistant", "esphome"]
+}
